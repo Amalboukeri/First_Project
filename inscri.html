@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sign up</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        /*background: #464343;*/
+        background-image: url(imgg.jpg);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .form-container {
+        background: #fde2e2;
+        padding: 40px 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+      }
+
+      .form-container h2 {
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      .form-container form {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .form-container input {
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+      }
+
+      .form-container button {
+        margin-top: 20px;
+        padding: 12px;
+        border: none;
+        background-color: #ff4b81; /* Rose vif */
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+
+      .form-container button:hover {
+        background-color: #ff1c68;
+      }
+
+      .form-container p {
+        margin-top: 20px;
+        font-size: 14px;
+      }
+
+      .form-container a {
+        color: #ff4b81;
+        text-decoration: none;
+      }
+
+      .form-container a:hover {
+        text-decoration: underline;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      #reset {
+        background-color: rgb(114, 112, 110);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Create an Account</h2>
+      <form action="#" method="POST">
+        <input type="text" name="username" placeholder="Username" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input
+          type="password"
+          name="password"
+          placeholder="Password"
+          required
+        />
+        <input
+          type="password"
+          name="confirm_password"
+          placeholder="Confirm Password"
+          required
+        />
+        <button type="submit">Sign Up</button>
+        <button type="reset" id="reset">Cancel</button>
+      </form>
+      <p>Already have an account? <a href="#">Log In</a></p>
+    </div>
+  </body>
+</html>

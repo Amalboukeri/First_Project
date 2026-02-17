@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tangled (2010)</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #1e1a2b;
+        color: #f0e6f6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .movie-box {
+        background: #2a223d;
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(255, 192, 203, 0.15);
+        display: flex;
+        flex-direction: row;
+        overflow: hidden;
+        max-width: 1100px;
+        width: 90%;
+      }
+
+      .content {
+        flex: 2;
+        padding: 40px 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .content h1 {
+        color: #fa8c9c;
+        box-shadow: rgb(243, 231, 213);
+        font-size: 2.4em;
+        margin-bottom: 20px;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+
+      .content p {
+        font-size: 1.1em;
+        line-height: 1.6;
+        color: #d9cfe8;
+        margin-bottom: 30px;
+      }
+
+      .video-box {
+        margin-top: 10px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      }
+
+      .video-box iframe {
+        width: 100%;
+        height: 250px;
+        border: none;
+      }
+
+      .poster {
+        flex: 1.2;
+        max-width: 300px;
+        height: 500px;
+        background: #1e1a2b;
+      }
+
+      .poster img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      @media (max-width: 768px) {
+        .movie-box {
+          flex-direction: column-reverse;
+          text-align: center;
+        }
+
+        .poster {
+          max-width: 100%;
+        }
+
+        .content {
+          padding: 20px;
+        }
+
+        .video-box iframe {
+          height: 200px;
+        }
+      }
+      .button-container {
+        display: flex;
+        gap: 20px;
+      }
+
+      .btn {
+        padding: 12px 28px;
+        font-size: 1em;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 550px;
+      }
+
+      .btn-watch {
+        background-color: #ff7eb9;
+        color: #fff;
+      }
+
+      .btn-watch:hover {
+        background-color: #e36ca2;
+      }
+
+      .btn-save {
+        background-color: #e4dede;
+        color: #6a4caf;
+        border: 2px solid #6a4caf;
+      }
+
+      .btn-save:hover {
+        background-color: #6a4caf;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="movie-box">
+      <div class="content">
+        <h1>Tangled 2010</h1>
+        <p>
+          Rapunzel, a young girl with magical golden hair, escapes her isolated
+          tower and sets off on an adventurous journey with the charming thief
+          Flynn Rider. In a world full of lights, danger, and self-discovery,
+          she finds her destiny.
+        </p>
+        <h3>Trailer</h3>
+        <div class="video-box">
+          <iframe src="trailer.mp4" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="poster">
+        <img src="Tangled.jpg" alt="Tangled Movie Poster" />
+      </div>
+    </div>
+    <div class="button-container">
+      <button type="submit" class="btn btn-watch">Watch</button>
+      <button type="submit" class="btn btn-save">Save</button>
+    </div>
+  </body>
+</html>
